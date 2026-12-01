@@ -1,4 +1,3 @@
-"""Test cho chapter3.py. Chay: python testcase.py  (hoac: pytest testcase.py)"""
 import math
 import numpy as np
 from chapter3 import *
