@@ -1,9 +1,3 @@
-"""
-Chapter 3 - Giai tich Ma tran (Matrix Calculus)
-Quy uoc (theo giao trinh): dao ham cua f: R^n -> R^m la ma tran n x m,
-tuc la grad f(x)[i, j] = d f_j / d x_i.
-Chi dung numpy.
-"""
 import math
 import numpy as np
 
