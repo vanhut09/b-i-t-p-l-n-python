@@ -3,7 +3,7 @@
 ## Lần 1: Đọc, phân tích tài liệu và yêu cầu lập trình Chapter 3
 
 -   **Ngày thực hiện:** 01/12/2026
--   **Người thực hiện:** \[ĐIỀN HỌ TÊN\]
+-   **Người thực hiện:** Nguyễn Tâm Đắc
 -   **Chapter/phần công việc:** Chapter 3 -- Giải tích ma trận (Matrix
     Calculus)
 -   **Mục tiêu sử dụng prompt:**
@@ -37,8 +37,8 @@
 
 ## Lần 2: Xác định phạm vi công thức và chức năng cần lập trình trong Chapter 3
 
--   **Ngày thực hiện:** \[ĐIỀN NGÀY THỰC HIỆN\]
--   **Người thực hiện:** \[ĐIỀN HỌ TÊN\]
+-   **Ngày thực hiện:** 02/12/2026
+-   **Người thực hiện:** Nguyễn Tâm Đắc
 -   **Chapter/phần công việc:** Chapter 3 -- Phạm vi công thức và chức
     năng triển khai bằng Python
 -   **Mục tiêu sử dụng prompt:** Chuyển các nội dung toán học trong
@@ -73,8 +73,8 @@
 
 ## Lần 3: Rà soát mã nguồn và kiểm thử các chức năng Chapter 3
 
--   **Ngày thực hiện:** \[ĐIỀN NGÀY THỰC HIỆN\]
--   **Người thực hiện:** \[ĐIỀN HỌ TÊN\]
+-   **Ngày thực hiện:** 03/12/2026
+-   **Người thực hiện:** Nguyễn Tâm Đắc
 -   **Chapter/phần công việc:** Chapter 3 -- Rà soát tính đúng đắn của
     các hàm giải tích ma trận
 -   **Mục tiêu sử dụng prompt:** Kiểm tra sự phù hợp giữa mã nguồn
