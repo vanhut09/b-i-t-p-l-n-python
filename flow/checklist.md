@@ -82,7 +82,7 @@ Checklist này dùng để theo dõi hai phần: **soạn bộ prompt** và **tr
 
 ### B5. đặc tả kỹ thuật `spec.md`
 - [X] Phạm vi – chapter này làm phần nào của giáo trình
-Từng chức năng / hàm
+- Từng chức năng / hàm
 - [X] Mục đích
 - [X] Công thức toán (theo PDF)
 - [X] Input: kiểu dữ liệu, điều kiện hợp lệ
