@@ -112,12 +112,14 @@ Checklist này dùng để theo dõi hai phần: **soạn bộ prompt** và **tr
 
 | Hạng mục | Người phụ trách | Trạng thái | Ghi chú |
 |---|---|---|---|
-| Soạn `prompt_templates.md` | [Điền tên] | Chưa bắt đầu | |
-| Hoàn thiện `checklist.md` | [Điền tên] | Chưa bắt đầu | |
-| Đọc tài liệu Chapter 6 | [Điền tên] | Chưa bắt đầu | |
-| Viết code Chapter 6 | [Điền tên] | Chưa bắt đầu | |
-| Viết test Chapter 6 | [Điền tên] | Chưa bắt đầu | |
-| Viết `specs.md` | [Điền tên] | Chưa bắt đầu | |
-
+| Chapter 1 | [Điền tên] | X | |
+| chapter 2 | [Điền tên] | X | |
+| Chapter 3 | [Điền tên] | X | |
+| Chapter 4 | [Điền tên] | X | |
+| Chapter 6 | [LÊ MINH KHÔI] | X | |
+| Prompt_templates.md | [LÊ MINH KHÔI] | X | |
+| checklist.md | [LƯƠNG GIA KHÁNH]  | X | |
+| RULES.md  |            | X | |
+| risks.md  |            | X | |
 **Quy ước trạng thái:** `Chưa bắt đầu` / `Đang thực hiện` / `Chờ kiểm tra` / `Hoàn thành`.
 
