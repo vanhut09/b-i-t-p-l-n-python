@@ -24,10 +24,4 @@ Chạy lệnh:
 
 ```bash
 python -m unittest -v testcase.py
-```
-
-Bộ kiểm thử kiểm tra các nhóm chức năng: đạo hàm cấp cao, Taylor/Maclaurin, Taylor nhiều biến theo hướng, đạo hàm riêng, gradient, Hessian, Jacobian, phân loại điểm dừng, quy tắc tích, quy tắc chuỗi, công thức đạo hàm ma trận và kiểm tra gradient bằng sai phân trung tâm.
-
-## 5. Ghi chú
-
-Tên hàm Python được giữ bằng tiếng Anh để dễ sử dụng trong mã nguồn và tương thích với các thư viện lập trình; tài liệu, chú thích và thông báo trong chương trình được Việt hóa.
+```được Việt hóa.
