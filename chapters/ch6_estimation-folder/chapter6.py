@@ -1,6 +1,6 @@
 """
 Chapter 6 – Đặc trưng mẫu và các phương pháp ước lượng
-Cơ sở toán cho Machine Learning (một file duy nhất)
+Cơ sở toán cho Machine Learning (code Chapter 6)
 
 Nội dung:
   1. Đặc trưng mẫu: mean, variance, std, frequency
@@ -12,7 +12,7 @@ Chạy demo:
   python chapter6.py
 
 Chạy test (cần pytest):
-  pytest -q chapter6.py
+  pytest -q test_chapter6.py
 """
 from __future__ import annotations
 
@@ -264,113 +264,6 @@ def main() -> None:
     print(f"Gaussian MLE: μ̂ = {mu:.6f}, σ̂² = {s2:.6f}")
 
 
-# =============================================================================
-# Pytest (chạy: pytest -q chapter6.py)
-# =============================================================================
-
-def test_sample_statistics_exact():
-    import pytest
-
-    data = [1, 2, 3]
-    assert sample_mean(data) == pytest.approx(2.0)
-    assert sample_variance(data, ddof=0) == pytest.approx(2 / 3)
-    assert sample_variance(data, ddof=1) == pytest.approx(1.0)
-    assert sample_std(data, ddof=1) == pytest.approx(1.0)
-
-
-def test_sample_frequency():
-    import pytest
-
-    assert sample_frequency(8, 10) == pytest.approx(0.8)
-    with pytest.raises(ValueError):
-        sample_frequency(11, 10)
-    with pytest.raises(TypeError):
-        sample_frequency(True, 10)  # type: ignore[arg-type]
-
-
-def test_mean_interval_contains_sample_mean():
-    data = [2, 4, 6, 8, 10]
-    low, high = mean_confidence_interval(data, confidence=0.95)
-    assert low < sample_mean(data) < high
-    assert high - low > 0
-
-
-def test_proportion_interval():
-    low, high = proportion_confidence_interval(80, 100, confidence=0.95)
-    assert 0 <= low < 0.8 < high <= 1
-
-
-def test_variance_interval():
-    data = [1, 2, 3, 4, 5]
-    low, high = variance_confidence_interval(data)
-    s2 = sample_variance(data, ddof=1)
-    assert 0 < low < s2 < high
-
-
-def test_ols_exact_line():
-    import pytest
-
-    intercept, slope = ols_linear([1, 2, 3], [3, 5, 7])
-    assert intercept == pytest.approx(1.0)
-    assert slope == pytest.approx(2.0)
-
-
-def test_ols_hand_calculation():
-    import pytest
-
-    a, b = ols_linear([1.0, 2.0, 3.0, 4.0], [2.0, 3.0, 5.0, 4.0])
-    assert a == pytest.approx(1.5)
-    assert b == pytest.approx(0.8)
-
-
-def test_invalid_empty_data():
-    import pytest
-
-    with pytest.raises(ValueError):
-        sample_mean([])
-    with pytest.raises(ValueError):
-        sample_variance([1.0], ddof=1)
-
-
-def test_ols_rejects_constant_x():
-    import pytest
-
-    with pytest.raises(ValueError):
-        ols_linear([2, 2, 2], [1, 2, 3])
-
-
-def test_mle_and_map_bernoulli():
-    import pytest
-
-    data = [1, 1, 0, 1, 0]
-    assert bernoulli_mle(data) == pytest.approx(0.6)
-    assert bernoulli_map(data, alpha=2, beta=2) == pytest.approx(4 / 7)
-
-
-def test_gaussian_mle_uses_n_denominator():
-    import pytest
-
-    mu, variance = gaussian_mle([1, 2, 3])
-    assert mu == pytest.approx(2.0)
-    assert variance == pytest.approx(2 / 3)
-
-
-def test_map_rejects_boundary_mode():
-    import pytest
-
-    with pytest.raises(ValueError):
-        bernoulli_map([1, 1, 1], alpha=1, beta=1)
-
-
-def test_confidence_bounds():
-    import pytest
-
-    with pytest.raises(ValueError):
-        mean_confidence_interval([1, 2, 3], confidence=1.0)
-    with pytest.raises(ValueError):
-        mean_confidence_interval([1, 2, 3], confidence=0.0)
-
 
 if __name__ == "__main__":
-    main
-
+    main()
