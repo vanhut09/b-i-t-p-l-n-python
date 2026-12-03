@@ -80,7 +80,7 @@ Checklist này dùng để theo dõi hai phần: **soạn bộ prompt** và **tr
 - [X] Đã xử lý các test fail hoặc ghi rõ lỗi còn tồn tại.
 - [X] Không ghi số lượng test pass nếu chưa có kết quả chạy thực tế.
 
-### B5. đặc tả kỹ thuật `spec.md`
+### B5. Đặc tả kỹ thuật `spec.md`
 - [X] Phạm vi – chapter này làm phần nào của giáo trình
 - Từng chức năng / hàm
 - [X] Mục đích
