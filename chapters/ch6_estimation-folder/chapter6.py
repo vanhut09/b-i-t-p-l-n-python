@@ -7,13 +7,8 @@ Nội dung:
   2. Khoảng tin cậy: trung bình (t), tỷ lệ (Wald), phương sai (χ²)
   3. OLS: y = a + b x (công thức đóng)
   4. MLE / MAP: Bernoulli, Gaussian, MAP + Beta
-
-Chạy demo:
-  python chapter6.py
-
-Chạy test (cần pytest):
-  pytest -q test_chapter6.py
 """
+
 from __future__ import annotations
 
 from typing import Sequence, Tuple, Union
