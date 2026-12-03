@@ -112,16 +112,16 @@ Checklist này dùng để theo dõi hai phần: **soạn bộ prompt** và **tr
 
 | Hạng mục | Người phụ trách | Trạng thái | Ghi chú |
 |---|---|---|---|
-| Chapter 1 | [Điền tên] | X | |
-| chapter 2 | [Điền tên] | X | |
+| Chapter 1 | [Nguyễn Đinh Hoàng Tới] | X | |
+| chapter 2 | [Nguyễn Đinh Hoàng Tới] | X | |
 | Chapter 3 | [Điền tên] | X | |
 | Chapter 4 | [Điền tên] | X | |
 | Chapter 5 | [Điền tên] | X | |
 | Chapter 6 | [LÊ MINH KHÔI] | X | |
 | Prompt_templates.md | [LÊ MINH KHÔI] | X | |
 | checklist.md | [LƯƠNG GIA KHÁNH]  | X | |
-| RULES.md  |            | X | |
-| risks.md  |            | X | |
+| RULES.md  |     Nguyễn Đinh Hoàng Tới       | X | |
+| risks.md  |    Nguyễn Đinh Hoàng Tới        | X | |
 | requirements.txt |     | X | |
 | flow |                 | X | |
 **Quy ước trạng thái:** `Chưa bắt đầu` / `Đang thực hiện` / `Chờ kiểm tra` / `Hoàn thành`.
