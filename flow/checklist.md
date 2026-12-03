@@ -116,6 +116,7 @@ Checklist này dùng để theo dõi hai phần: **soạn bộ prompt** và **tr
 | chapter 2 | [Điền tên] | X | |
 | Chapter 3 | [Điền tên] | X | |
 | Chapter 4 | [Điền tên] | X | |
+| Chapter 5 | [Điền tên] | X | |
 | Chapter 6 | [LÊ MINH KHÔI] | X | |
 | Prompt_templates.md | [LÊ MINH KHÔI] | X | |
 | checklist.md | [LƯƠNG GIA KHÁNH]  | X | |
