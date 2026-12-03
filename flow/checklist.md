@@ -121,5 +121,7 @@ Checklist này dùng để theo dõi hai phần: **soạn bộ prompt** và **tr
 | checklist.md | [LƯƠNG GIA KHÁNH]  | X | |
 | RULES.md  |            | X | |
 | risks.md  |            | X | |
+| requirements.txt |     | X | |
+| flow |                 | X | |
 **Quy ước trạng thái:** `Chưa bắt đầu` / `Đang thực hiện` / `Chờ kiểm tra` / `Hoàn thành`.
 
