@@ -2,7 +2,7 @@
 
 ## Lần 1: Đọc, phân tích tài liệu và yêu cầu lập trình Chapter 3
 
--   **Ngày thực hiện:** \[ĐIỀN NGÀY THỰC HIỆN\]
+-   **Ngày thực hiện:** 01/12/2026
 -   **Người thực hiện:** \[ĐIỀN HỌ TÊN\]
 -   **Chapter/phần công việc:** Chapter 3 -- Giải tích ma trận (Matrix
     Calculus)
