@@ -2,7 +2,7 @@
 
 ## Mục: Phân tích và Triển khai Chapter 1 (Ma trận – Định thức)
 
-- **Ngày thực hiện:** 11/12/2026
+- **Ngày thực hiện:** 5/12/2026
 - **Người thực hiện:** Thành viên nhóm
 - **Chapter / Phần công việc:** Chapter 1 - Ma trận, Định thức, Hạng và Nghịch đảo Gauss–Jordan
 - **Mục tiêu sử dụng prompt:** Đặc tả bài toán, phân tích độ phức tạp thuật toán, thiết kế bộ kiểm thử độc lập (Oracle) và cài đặt các phép toán ma trận từ đầu bằng NumPy cơ bản.
