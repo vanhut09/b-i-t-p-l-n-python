@@ -1,14 +1,3 @@
-"""
-Chapter 6 – Đặc trưng mẫu và các phương pháp ước lượng
-Cơ sở toán cho Machine Learning (code Chapter 6)
-
-Nội dung:
-  1. Đặc trưng mẫu: mean, variance, std, frequency
-  2. Khoảng tin cậy: trung bình (t), tỷ lệ (Wald), phương sai (χ²)
-  3. OLS: y = a + b x (công thức đóng)
-  4. MLE / MAP: Bernoulli, Gaussian, MAP + Beta
-"""
-
 from __future__ import annotations
 
 from typing import Sequence, Tuple, Union
